@@ -204,3 +204,4 @@ To download historical climate model data use the Snakemake file in `snakemake_c
 If you would like to extract a single level from 3D data, e.g. 850 hPa temperature, you can use `src
 /extract_level.py`. This could be useful to reduce the amount of data that needs to be loaded into RAM. An example
  usage would be: `python extract_level.py --input_fns DATADIR/5.625deg/temperature/*.nc --output_dir OUTDIR --level 850`
+Setup for Module 5 practice
